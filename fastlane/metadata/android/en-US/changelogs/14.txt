@@ -1,0 +1,1 @@
+Enable R8 code shrinking and resource minification for release builds.
