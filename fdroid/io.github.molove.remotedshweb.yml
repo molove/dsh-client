@@ -14,14 +14,14 @@ RepoType: git
 Repo: https://github.com/molove/dsh-client.git
 
 Builds:
-  - versionName: 1.0.12
-    versionCode: 13
-    commit: 920903e13c6b9f9bc5f1aec6c504c7663edca16b
+  - versionName: 1.0.13
+    versionCode: 14
+    commit: 3e163d95ce3c3cea012600740b0d9c27bf26a786
     subdir: app
     gradle:
       - yes
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 1.0.12
-CurrentVersionCode: 13
+CurrentVersion: 1.0.13
+CurrentVersionCode: 14
